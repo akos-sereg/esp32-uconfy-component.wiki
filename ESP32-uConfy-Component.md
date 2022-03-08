@@ -29,7 +29,10 @@ This component (esp32-uconfy-component) is an integration point with uConfy for 
 
 
 
-### Get your Device ID and API Key
+### Get your `Device ID` and `API Key`
+
+You will need these parameters when calling `uconfy_init` from your esp32 app.
+
  - Click "_Configure_" button on your device's card
  - Navigate to "_Access_" tab to see Device ID and API Key
 
@@ -63,6 +66,9 @@ void configs_fetched() {
 
 void wifi_connected() {
     uconfy_fetch_configs(&configs_fetched);
+
+    uconfy_log("Device started, and connected to WIFI");
+    uconfy_flush_logs();
 }
 
 void app_main()
@@ -75,3 +81,9 @@ void app_main()
     uconfy_init("{DeviceID}", "{ApiKey}");
 }
 ```
+
+The above code snippet will
+ - Initialize uConfy: set deviceId and apiKey, uConfy managed wifi connection
+ - When connected to wifi network, it would
+   - start fetching configs from uConfy
+   - stores a log entry in device memory, then flush it to uConfy
