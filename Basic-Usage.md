@@ -1,18 +1,3 @@
-# uConfy
-
-uConfy is an online service that can be accessed by wifi-enabled microcontroller devices to fetch configs from, or send logs into. Once your microcontroller is integrated with uConfy, you can update your device configuration at any time, and also you can see its logs and activity on an online dashboard.
-
-## Example
-
-As an example, here is a screenshot of a registered device that is being used to measure CO2 level. The device sends data to Thingspeak, but its also integrated with uConfy so we can see its logs.
-
-![image](https://user-images.githubusercontent.com/2828285/157316232-b3a47640-d5ea-4f4a-9173-59a7ea02d71e.png)
-
-
-## About this repository
-
-This component (esp32-uconfy-component) is an integration point with uConfy for ESP32 (Espressif) devices.
-
 ## Usage
 
 ### Register your device on uConfy
