@@ -1,9 +1,11 @@
-## Usage
+# Usage
 
-### Register your device on uConfy
+## Hook-up
+
+### Register your device on &micro;Confy
 
  - First you need to make a registration at https://uconfy.herokuapp.com
- - Once logged-in to uConfy, click "_Add new device_", and fill the Name and Platform fields. Click Add.
+ - Once logged-in to &micro;Confy, click "_Add new device_", and fill the Name and Platform fields. Click Add.
  - Your device should appear in the list
 
 <details><summary>The result of this step should look like this</summary>
@@ -11,7 +13,6 @@
 ![image](https://user-images.githubusercontent.com/2828285/157317879-c733f891-164e-4412-aa03-0796b7fc3192.png)
 
 </details>
-
 
 
 ### Get your `Device ID` and `API Key`
@@ -40,7 +41,7 @@ You will need these parameters when calling `uconfy_init` from your esp32 app.
 
 </details>
 
-### Hook up uConfy in your project
+### Hook-up &micro;Confy in your project
 
 Insert the following code into your `void app_main()` function:
 
@@ -62,13 +63,16 @@ void app_main()
     // ... 
     // place the following lines to the end of your app_main:
     uconfy_load_from_nvs();
-    uconfy_initialize_wifi("{Your-Wifi-SSID}", "{Your-Wifi-Password}", &wifi_connected);
+    uconfy_initialize_wifi("{Your-Wifi-SSID}", "{Your-Wifi-Password}", 1, &wifi_connected);
     uconfy_init("{DeviceID}", "{ApiKey}");
 }
 ```
 
 The above code snippet will
- - Initialize uConfy: set deviceId and apiKey, uConfy managed wifi connection
+ - Initialize &micro;Confy
+   - initialize NVS store, and load configs if there is any 
+   - initialize &micro;Confy-managed wifi, which supports primary/secondary wifi fallbacks
+   - initialize deviceId and apiKey, which is required for service authorization
  - When connected to wifi network, it would
    - start fetching configs from uConfy
    - stores a log entry in device memory, then flush it to uConfy
