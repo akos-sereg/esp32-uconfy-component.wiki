@@ -25,3 +25,9 @@ This component (esp32-uconfy-component) is an integration point with &micro;Conf
 This is an experimental hobby project, and I am the only developer who maintains this thing. I find it useful for my esp32 projects, and I keep adding features that are suitable for my use-cases. 
 
 I am happy to receive feature requests, so drop me a message if you miss something.
+
+## Resources
+
+[API Documentation (library)](https://github.com/akos-sereg/esp32-uconfy-component/wiki/API-Documentation-(library))
+
+[Usage](https://github.com/akos-sereg/esp32-uconfy-component/wiki/Usage)
