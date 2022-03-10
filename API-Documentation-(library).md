@@ -70,3 +70,17 @@ Get integer parameter from persisted store.
 Method returns with `int` tyoe, representing the stored value for the given `key`.
 
 ## Sending Logs
+
+### `uconfy_log`
+
+Stores a log entry in memory. These log entries can be flushed out to &micro;Confy backend later, with `uconfy_flush_logs` call.
+
+#### Arguments
+
+| Name  | Description |
+| ------------- | ------------- |
+| `char *message`  | Log entry  |
+
+### `uconfy_flush_logs`
+
+Sends log entries to &micro;Confy backend, then deletes all messages from memory.
