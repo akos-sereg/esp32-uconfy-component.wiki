@@ -54,7 +54,6 @@ void wifi_connected() {
     uconfy_fetch_configs(&configs_fetched);
 
     uconfy_log("Device started, and connected to WIFI");
-    uconfy_flush_logs();
 }
 
 void app_main()
