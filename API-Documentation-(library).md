@@ -106,7 +106,7 @@ uconfy_flush_logs();
 
 ### `uconfy_log`
 
-Stores a log entry in memory. These log entries can be flushed out to &micro;Confy backend later, with `uconfy_flush_logs` call.
+Send log instantly to &micro;Confy backend. Please note that this is a blocking call.
 
 #### Arguments
 
@@ -114,6 +114,3 @@ Stores a log entry in memory. These log entries can be flushed out to &micro;Con
 | ------------- | ------------- |
 | `char *message`  | Log entry  |
 
-### `uconfy_flush_logs`
-
-Sends log entries to &micro;Confy backend, then deletes all messages from memory.
