@@ -74,4 +74,4 @@ The above code snippet will
    - initialize deviceId and apiKey, which is required for service authorization
  - When connected to wifi network, it would
    - start fetching configs from uConfy
-   - stores a log entry in device memory, then flush it to uConfy
+   - send a log entry
