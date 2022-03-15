@@ -46,6 +46,8 @@ You will need these parameters when calling `uconfy_init` from your esp32 app.
 Insert the following code into your `void app_main()` function:
 
 ```C
+#include "uconfy.h"
+
 void configs_fetched() {
     printf("Config value for 'foo' is fetched: %s\n", uconfy_get_string_param("foo", "bar"));
 }
