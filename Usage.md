@@ -43,6 +43,11 @@ You will need these parameters when calling `uconfy_init` from your esp32 app.
 
 ### Hook-up &micro;Confy in your project
 
+Add the following line to your CMakeLists.txt file (in root folder of your project), by replacing `your-project-root-folder` with the folder path of your project.
+```
+set(EXTRA_COMPONENT_DIRS <your-project-root-folder>/components)
+```
+
 Insert the following code into your `void app_main()` function:
 
 ```C
