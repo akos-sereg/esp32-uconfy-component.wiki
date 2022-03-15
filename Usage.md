@@ -32,7 +32,7 @@ You will need these parameters when calling `uconfy_init` from your esp32 app.
 
  - Make sure that `components `folder exists in the root of your project
  - `$ cd components`
- - `$ git checkout https://github.com/akos-sereg/esp32-uconfy-component.git`
+ - `$ git clone https://github.com/akos-sereg/esp32-uconfy-component.git`
 
 <details><summary>The result of this step should look like this</summary>
 
