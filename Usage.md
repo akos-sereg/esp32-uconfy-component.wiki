@@ -70,7 +70,7 @@ void app_main()
     // place the following lines to the end of your app_main:
     uconfy_load_from_nvs();
     uconfy_initialize_wifi("{Your-Wifi-SSID}", "{Your-Wifi-Password}", 1, &wifi_connected);
-    uconfy_init("{DeviceID}", "{ApiKey}");
+    uconfy_init("{DeviceID}", "{ApiKey}", false);
 }
 ```
 
